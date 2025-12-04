@@ -1,0 +1,19 @@
+components/passport-pages/LeaderboardPage.tsx(3,59): error TS2724: '"react-icons/fi"' has no exported member named 'FiCrown'. Did you mean 'FiFrown'?
+components/passport-pages/SchedulePage.tsx(160,58): error TS2322: Type '{ className: string; }' is not assignable to type 'IconBaseProps'.
+  Property 'className' does not exist on type 'IconBaseProps'.
+components/passport-pages/SchedulePage.tsx(165,59): error TS2322: Type '{ className: string; }' is not assignable to type 'IconBaseProps'.
+  Property 'className' does not exist on type 'IconBaseProps'.
+components/passport-pages/VisaGridPage.tsx(147,25): error TS2322: Type '{ className: string; }' is not assignable to type 'IconBaseProps'.
+  Property 'className' does not exist on type 'IconBaseProps'.
+components/passport-pages/VisaGridPage.tsx(153,23): error TS2322: Type '{ className: string; }' is not assignable to type 'IconBaseProps'.
+  Property 'className' does not exist on type 'IconBaseProps'.
+components/passport-pages/VisaGridPage.tsx(367,37): error TS2322: Type '{ size: number; className: string; }' is not assignable to type 'IconBaseProps'.
+  Property 'className' does not exist on type 'IconBaseProps'.
+components/passport-pages/VisaPointsPage.tsx(246,23): error TS2322: Type '{ className: string; }' is not assignable to type 'IconBaseProps'.
+  Property 'className' does not exist on type 'IconBaseProps'.
+components/passport-pages/VisaPointsPage.tsx(271,27): error TS2322: Type '{ size: number; className: string; }' is not assignable to type 'IconBaseProps'.
+  Property 'className' does not exist on type 'IconBaseProps'.
+components/passport-pages/VisaPointsPage.tsx(537,22): error TS2322: Type '{ className: string; }' is not assignable to type 'IconBaseProps'.
+  Property 'className' does not exist on type 'IconBaseProps'.
+components/passport-pages/VisaPointsPage.tsx(675,23): error TS2322: Type '{ className: string; }' is not assignable to type 'IconBaseProps'.
+  Property 'className' does not exist on type 'IconBaseProps'.

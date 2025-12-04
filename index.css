@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-bg: #ffffff;
+  --color-brand-dark-blue: #0A2647;
+  --color-brand-blue: #205295;
+  --color-brand-light-blue: #2C74B3;
+  --color-brand-yellow: #FFC107;
+  --color-brand-teal: #14B8A6;
+  --color-brand-black: #ffffff;
+  /* Changed to white to enforce light theme in dark mode */
+
+  /* Passport specific theme colors */
+  --color-brand-passport-bg: #ffffff;
+  --color-brand-passport-cover: #0A2A4E;
+  --color-brand-passport-border: #E1C16E;
+  --color-brand-passport-accent: #FFC759;
+  --color-brand-passport-primary: #2d3748;
+  --color-brand-passport-subtle: #718096;
+
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Lora', serif;
+  --font-display: 'Poppins', sans-serif;
+
+  /* Classy Admin Palette */
+  --color-admin-sidebar: #0f172a;
+  /* Slate 900 - Deep, rich dark */
+  --color-admin-sidebar-hover: #1e293b;
+  /* Slate 800 */
+  --color-admin-accent: #3b82f6;
+  /* Blue 500 - Vibrant but professional */
+  --color-admin-accent-hover: #2563eb;
+  /* Blue 600 */
+  --color-admin-surface: #ffffff;
+  --color-admin-border: #e2e8f0;
+  /* Slate 200 */
+  --color-admin-text-primary: #1e293b;
+  /* Slate 800 */
+  --color-admin-text-secondary: #64748b;
+  /* Slate 500 */
+}
+
+@layer base {
+  body {
+    @apply bg-white text-gray-900;
+  }
+
+  /* Force light mode styles even if dark class is present */
+  .dark body {
+    @apply bg-white text-gray-900;
+  }
+}
+
+/* Custom Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 rounded-full;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-400;
+}
+
+/* Passport Scrollbar */
+.passport-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.passport-scrollbar::-webkit-scrollbar-track {
+  background: #e0e0e0;
+  border-radius: 10px;
+}
+
+.passport-scrollbar::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+.passport-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Remove dark mode scrollbar overrides or make them same as light */
+.dark .passport-scrollbar::-webkit-scrollbar-track {
+  background: #e0e0e0;
+}
+
+.dark .passport-scrollbar::-webkit-scrollbar-thumb {
+  background: #888;
+}
+
+.dark .passport-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
